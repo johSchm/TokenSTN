@@ -7,7 +7,7 @@
 
 ![Alt text](figures/pitcher.svg)
 
-Official implementation of **[Geometrically Constrained and Token-Based Probabilistic Spatial Transformers]((https://arxiv.org/abs/2509.11218))**.
+Official implementation of **[Geometrically Constrained and Token-Based Probabilistic Spatial Transformers](https://arxiv.org/abs/2509.11218)**.
 
 Accepted at the [ECCV](https://eccv.ecva.net/) [BISCUIT](https://rom42pla.github.io/biscuit_workshop/cfp/) Workshop as a Spotlight.
 
